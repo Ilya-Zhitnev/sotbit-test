@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="b79ab496-c6e2-4659-98a8-1cd9f29aa47f" name="sotbit-test">
+        <fileTransfer rootFolder="/home/bitrix/www" accessType="SFTP" host="192.168.100.3" port="22" sshConfigId="d619c198-d76a-4ea3-86f4-c7e25b890c52" sshConfig="root@192.168.100.3:22 password">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" keepAliveTimeout="0" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>
